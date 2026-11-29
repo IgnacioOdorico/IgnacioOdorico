@@ -19,49 +19,49 @@
   <text class="title" x="36" y="32" fill="#e6edf3">Lenguajes más usados</text>
   <rect x="24" y="54" width="432" height="10" rx="5" fill="#30363d"/>
   <g clip-path="url(#bar)">
-    <rect class="seg" style="animation-delay:0.00s" x="24.00" y="54" width="198.82" height="10" fill="#3572A5"/>
-    <rect class="seg" style="animation-delay:0.15s" x="222.82" y="54" width="130.46" height="10" fill="#3178c6"/>
-    <rect class="seg" style="animation-delay:0.30s" x="353.28" y="54" width="54.68" height="10" fill="#b07219"/>
-    <rect class="seg" style="animation-delay:0.45s" x="407.96" y="54" width="23.12" height="10" fill="#e34c26"/>
-    <rect class="seg" style="animation-delay:0.60s" x="431.08" y="54" width="9.68" height="10" fill="#8b949e"/>
-    <rect class="seg" style="animation-delay:0.75s" x="440.76" y="54" width="8.84" height="10" fill="#663399"/>
-    <rect class="seg" style="animation-delay:0.90s" x="449.60" y="54" width="6.40" height="10" fill="#6e7681"/>
+    <rect class="seg" style="animation-delay:0.00s" x="24.00" y="54" width="175.81" height="10" fill="#3572A5"/>
+    <rect class="seg" style="animation-delay:0.15s" x="199.81" y="54" width="115.37" height="10" fill="#3178c6"/>
+    <rect class="seg" style="animation-delay:0.30s" x="315.18" y="54" width="52.99" height="10" fill="#e34c26"/>
+    <rect class="seg" style="animation-delay:0.45s" x="368.17" y="54" width="48.35" height="10" fill="#b07219"/>
+    <rect class="seg" style="animation-delay:0.60s" x="416.52" y="54" width="16.16" height="10" fill="#663399"/>
+    <rect class="seg" style="animation-delay:0.75s" x="432.68" y="54" width="13.29" height="10" fill="#f1e05a"/>
+    <rect class="seg" style="animation-delay:0.90s" x="445.98" y="54" width="10.02" height="10" fill="#6e7681"/>
   </g>
   <g class="row" style="animation-delay:0.30s">
     <circle cx="29" cy="88" r="5" fill="#3572A5"/>
     <text class="label" x="42" y="92" fill="#c9d1d9">Python</text>
-    <text class="num" x="216" y="92" text-anchor="end" fill="#8b949e">46,0 %</text>
+    <text class="num" x="216" y="92" text-anchor="end" fill="#8b949e">40,7 %</text>
   </g>
   <g class="row" style="animation-delay:0.45s">
     <circle cx="245" cy="88" r="5" fill="#3178c6"/>
     <text class="label" x="258" y="92" fill="#c9d1d9">TypeScript</text>
-    <text class="num" x="432" y="92" text-anchor="end" fill="#8b949e">30,2 %</text>
+    <text class="num" x="432" y="92" text-anchor="end" fill="#8b949e">26,7 %</text>
   </g>
   <g class="row" style="animation-delay:0.60s">
-    <circle cx="29" cy="112" r="5" fill="#b07219"/>
-    <text class="label" x="42" y="116" fill="#c9d1d9">Java</text>
-    <text class="num" x="216" y="116" text-anchor="end" fill="#8b949e">12,7 %</text>
+    <circle cx="29" cy="112" r="5" fill="#e34c26"/>
+    <text class="label" x="42" y="116" fill="#c9d1d9">HTML</text>
+    <text class="num" x="216" y="116" text-anchor="end" fill="#8b949e">12,3 %</text>
   </g>
   <g class="row" style="animation-delay:0.75s">
-    <circle cx="245" cy="112" r="5" fill="#e34c26"/>
-    <text class="label" x="258" y="116" fill="#c9d1d9">HTML</text>
-    <text class="num" x="432" y="116" text-anchor="end" fill="#8b949e">5,4 %</text>
+    <circle cx="245" cy="112" r="5" fill="#b07219"/>
+    <text class="label" x="258" y="116" fill="#c9d1d9">Java</text>
+    <text class="num" x="432" y="116" text-anchor="end" fill="#8b949e">11,2 %</text>
   </g>
   <g class="row" style="animation-delay:0.90s">
-    <circle cx="29" cy="136" r="5" fill="#8b949e"/>
-    <text class="label" x="42" y="140" fill="#c9d1d9">PowerShell</text>
-    <text class="num" x="216" y="140" text-anchor="end" fill="#8b949e">2,2 %</text>
+    <circle cx="29" cy="136" r="5" fill="#663399"/>
+    <text class="label" x="42" y="140" fill="#c9d1d9">CSS</text>
+    <text class="num" x="216" y="140" text-anchor="end" fill="#8b949e">3,7 %</text>
   </g>
   <g class="row" style="animation-delay:1.05s">
-    <circle cx="245" cy="136" r="5" fill="#663399"/>
-    <text class="label" x="258" y="140" fill="#c9d1d9">CSS</text>
-    <text class="num" x="432" y="140" text-anchor="end" fill="#8b949e">2,0 %</text>
+    <circle cx="245" cy="136" r="5" fill="#f1e05a"/>
+    <text class="label" x="258" y="140" fill="#c9d1d9">JavaScript</text>
+    <text class="num" x="432" y="140" text-anchor="end" fill="#8b949e">3,1 %</text>
   </g>
   <g class="row" style="animation-delay:1.20s">
     <circle cx="29" cy="160" r="5" fill="#6e7681"/>
     <text class="label" x="42" y="164" fill="#c9d1d9">Otros</text>
-    <text class="num" x="216" y="164" text-anchor="end" fill="#8b949e">1,5 %</text>
+    <text class="num" x="216" y="164" text-anchor="end" fill="#8b949e">2,3 %</text>
   </g>
   <text class="foot" x="24" y="202" fill="#8b949e">Repos públicos propios · se actualiza solo con GitHub Actions</text>
-  <text class="foot" x="24" y="218" fill="#8b949e">Actualizado: 28/11/2026</text>
+  <text class="foot" x="24" y="218" fill="#8b949e">Actualizado: 29/11/2026</text>
 </svg>
